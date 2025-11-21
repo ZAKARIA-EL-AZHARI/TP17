@@ -1,3 +1,5 @@
+
+<img width="778" height="706" alt="tailletempsTP17" src="https://github.com/user-attachments/assets/5bb765dc-1411-4ad1-8816-c0be9169c11b" />
 # Laboratoire JSON vs XML vs Protobuf
 
 ## 📋 Description
